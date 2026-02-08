@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>xanny</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-family:Arial, sans-serif;
+      background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat;
+    }
+
+    .card{
+      width:350px;
+      padding:30px;
+      border-radius:20px;
+      backdrop-filter:blur(15px);
+      background:rgba(0,0,0,0.4);
+      text-align:center;
+      color:white;
+      box-shadow:0 20px 60px rgba(0,0,0,0.6);
+    }
+
+    .avatar{
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      object-fit:cover;
+      margin-bottom:15px;
+      border:3px solid #00eaff;
+    }
+
+    h1{
+      margin:0;
+      font-size:40px;
+      text-transform:lowercase;
+    }
+
+    p{
+      opacity:0.7;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:block;
+      padding:12px;
+      margin-top:15px;
+      border-radius:12px;
+      background:#00eaff;
+      color:black;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.2s;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <img class="avatar" src="https://i.imgur.com/4M34hi2.png" />
+
+    <h1>xanny</h1>
+    <p>digital artist</p>
+
+    <a class="btn" href="https://discord.com" target="_blank">Discord</a>
+    <a class="btn" href="https://t.me" target="_blank">Telegram</a>
+  </div>
+</body>
+</html>
